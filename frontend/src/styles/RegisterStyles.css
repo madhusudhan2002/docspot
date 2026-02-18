@@ -1,0 +1,43 @@
+/* Make the background a soft professional gray */
+body {
+    background-color: #f0f2f5; 
+}
+
+/* Center the card on the screen */
+.form-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #f0f2f5; 
+}
+
+/* The White Card Design */
+.register-form {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Soft shadow pop */
+    width: 100%;
+    max-width: 400px; /* Limit width so it looks like a card */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Styling */
+.form-title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Link Styling */
+.form-link {
+    text-align: center;
+    display: block;
+    margin-top: 10px;
+    color: #1890ff;
+    font-size: 14px;
+}

@@ -1,0 +1,83 @@
+.main {
+    block-size: 100vh;
+    padding: 0;
+    margin: 0;
+    background-color: #f7f7f7;
+}
+
+.layout {
+    display: flex;
+    block-size: 100%;
+}
+
+.sidebar {
+    min-block-size: 100vh;
+    inline-size: 300px;
+    background-color: #1e1e1e;
+    box-shadow: 0 0 2px #ccc;
+}
+
+.logo h6 {
+    color: white;
+    text-align: center;
+    margin: 20px 0;
+    font-size: 1.5rem;
+}
+
+.menu {
+    margin-block-start: 30px;
+}
+
+.menu-item {
+    margin-block-start: 20px;
+    padding: 15px;
+}
+
+.menu-item a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    margin-inline-start: 15px;
+}
+
+.menu-item i {
+    color: white;
+    font-size: 1.2rem;
+}
+
+.active {
+    background-color: #3f3f3f;
+    border-inline-start: 4px solid #fff;
+}
+
+.content {
+    inline-size: 100%;
+    block-size: 100%;
+}
+
+.header {
+    block-size: 10vh;
+    background-color: #fff;
+    box-shadow: 0 0 2px #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-inline-end: 20px;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-content i {
+    font-size: 1.5rem;
+    color: gray;
+}
+
+.body {
+    block-size: 90vh;
+    padding: 20px;
+    overflow-y: scroll;
+}
